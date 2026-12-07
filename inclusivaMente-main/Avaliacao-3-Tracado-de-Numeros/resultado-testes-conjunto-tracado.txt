@@ -1,0 +1,27 @@
+▶ Avaliação 3 - Traçado de números
+  ✔ 01 - retorna zero rodadas para fases desconhecidas (1.043989ms)
+  ✔ 02 - repete a sequência de alvos após quatro rodadas (0.556876ms)
+  ✔ 03 - normaliza a semente zero para um (1.614286ms)
+  ✔ 04 - representa os algarismos do número na ordem correta (15.462042ms)
+  ✔ 05 - dimensiona a área de desenho e separa os algarismos (10.055151ms)
+  ✔ 06 - calcula o comprimento acumulado pela distância entre pontos (6.498222ms)
+  ✔ 07 - distribui os pontos-guia uniformemente ao longo do comprimento (5.57349ms)
+  ✔ 08 - não desenha um caminho quando a distância é zero ou negativa (0.338512ms)
+  ✔ 09 - retorna o caminho inteiro quando a distância alcança ou excede o comprimento (0.176772ms)
+  ✔ 10 - interpola a posição final do caminho parcial entre dois pontos (0.265945ms)
+✔ Avaliação 3 - Traçado de números (43.372618ms)
+▶ numberTracePaths
+  ✔ identifica corretamente as fases de desenhar numeros (1.251547ms)
+  ✔ gera 4 numeros unicos de 1 algarismo e varia entre sessoes no nivel 1 (0.567862ms)
+  ✔ gera numeros bem variados de dois algarismos no nivel 2 (2.914565ms)
+  ✔ inicia o digito 4 pelas pontas (direita e perna de baixo), nunca por quinas (4.317947ms)
+  ✔ constroi tracos e pontos-guia validos para dois digitos (6.889453ms)
+✔ numberTracePaths (17.70446ms)
+ℹ tests 15
+ℹ suites 2
+ℹ pass 15
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 208.778758
